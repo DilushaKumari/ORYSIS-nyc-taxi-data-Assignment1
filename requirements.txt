@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+psycopg2-binary
+streamlit
+pyarrow
+python-dotenv
+openpyxl
+prefect
+plotly

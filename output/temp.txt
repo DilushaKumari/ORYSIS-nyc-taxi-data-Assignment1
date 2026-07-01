@@ -1,0 +1,23 @@
+
+HDilusha@JJM-LT-ICT047 MINGW64 /d/ORYSIS/Practise
+$  source /d/ORYSIS/Practise/venv/Scripts/activate
+(venv) 
+HDilusha@JJM-LT-ICT047 MINGW64 /d/ORYSIS/Practise
+$ python scripts/prefect_flow.py
+01:07:46.037 | INFO    | prefect - Starting temporary server on http://127.0.0.1:8606
+See https://docs.prefect.io/v3/concepts/server#how-to-guides for more information on running a dedicated Prefect server.
+01:07:51.552 | INFO    | Flow run 'fragrant-ant' - Beginning flow run 'fragrant-ant' for flow 'NYC Taxi ETL Pipeline'
+01:07:51.560 | INFO    | Flow run 'fragrant-ant' - NYC Taxi ETL Flow Started
+01:07:51.917 | INFO    | Task run 'Load Lookup Dimensions-546' - Finished in state Completed()
+01:07:51.982 | INFO    | Task run 'Load Date Dimension-200' - Finished in state Completed()
+01:07:58.685 | INFO    | Task run 'Load Time Dimension-e14' - Finished in state Completed()
+Processing : data\yellow_tripdata_2023-01.parquet
+Processing : data\yellow_tripdata_2023-02.parquet
+02:27:59.819 | INFO    | Task run 'Load Fact Table-2a4' - Finished in state Completed()leted()
+02:27:59.856 | INFO    | Flow run 'fragrant-ant' - NYC Taxi ETL Flow Completed Successfully
+02:28:00.774 | INFO    | Flow run 'fragrant-ant' - Finished in state Completed()
+02:28:01.933 | INFO    | prefect - Stopping temporary server on http://127.0.0.1:8606
+(venv) 
+HDilusha@JJM-LT-ICT047 MINGW64 /d/ORYSIS/Practise
+$ 
+ *  History restored 
