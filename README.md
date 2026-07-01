@@ -200,8 +200,7 @@ The Streamlit dashboard provides:
 ## 1. Clone Repository
 
 ```bash
-git clone <repository-url>
-cd ORYSIS
+git clone https://github.com/DilushaKumari/ORYSIS-nyc-taxi-data-Assignment1.git
 ```
 
 ---
